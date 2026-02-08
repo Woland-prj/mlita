@@ -1,0 +1,12 @@
+.DS_Store
+build
+cmake-build-debug
+*.txt
+*.bin
+!CMakeLists.txt
+!tests/*.txt
+outputs
+
+.cache
+.idea
+compile_commands.json
