@@ -1,12 +1,21 @@
+# Системные и IDE
 .DS_Store
-build
-cmake-build-debug
-*.txt
-*.bin
-!CMakeLists.txt
-!tests/*.txt
-outputs
-
 .cache
 .idea
 compile_commands.json
+
+# Сборка
+build
+cmake-build-debug
+outputs
+
+# Все .txt и .bin
+*.txt
+*.bin
+
+# Не игнорировать тестовые .txt
+!tests/
+!tests/*.txt
+
+# Не игнорировать CMakeLists
+!CMakeLists.txt
