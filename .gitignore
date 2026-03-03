@@ -15,7 +15,7 @@ outputs
 
 # Не игнорировать тестовые .txt
 !tests/
-!tests/*.txt
+!tests/**/*.txt
 
 # Не игнорировать CMakeLists
 !CMakeLists.txt
